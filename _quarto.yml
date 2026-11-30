@@ -13,6 +13,9 @@ website:
         text: Features and Targets
       - href: posts/web-scraping-api/index.qmd
         text: Web Scraping and API
+      - href: posts/book-reflection/index.qmd
+        text: After Reading Digital Minimalism
+
 
 format:
   html:
